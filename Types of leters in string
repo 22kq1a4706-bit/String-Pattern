@@ -1,0 +1,17 @@
+v="AEIOUaeiou"
+s=input()
+c=0
+con=0
+space=0
+for i in s:
+    if i in v:
+        c += 1
+    elif i==' ':
+        space += 1
+    else:
+        con += 1
+
+    
+print(" Numer of Vowels:",c)
+print(" Numer of Consonants:",con)
+print(" Numer of Spaces:",space)
